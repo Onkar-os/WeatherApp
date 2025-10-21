@@ -1,0 +1,74 @@
+/* Center content */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* App Title */
+h2 {
+  font-weight: 700;
+  color: #0d6efd;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Input & Button Row */
+form {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+input.form-control {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+input.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 4px #0d6efd50;
+}
+
+button.btn {
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+}
+
+/* Weather Card */
+.card {
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #e0eaff, #ffffff);
+  box-shadow: 0 8px 16px rgba(13, 110, 253, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 20px rgba(13, 110, 253, 0.25);
+}
+
+/* Temperature styling */
+.text-success {
+  color: #198754 !important;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+/* Loading message */
+p {
+  font-size: 1.1rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .form-control.w-25 {
+    width: 70% !important;
+  }
+
+  .card {
+    width: 90% !important;
+  }
+}
